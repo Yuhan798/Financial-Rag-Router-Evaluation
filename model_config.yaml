@@ -1,0 +1,24 @@
+models:
+  - name: YOUR MODEL_NAME
+    provider: openai_compatible
+    base_url: "your base url"
+    api_key_env: "QWEN_API_KEY"
+    model: "YOUR MODEL NAME"
+    temperature: 0
+    timeout: 60
+
+  - name: YOUR MODEL NAME
+    provider: openai_compatible
+    base_url: "your base url"
+    api_key_env: "QWEN_API_KEY"
+    model: "YOUR MODEL NAME"
+    temperature: 0
+    timeout: 60
+
+  - name: YOUR MODEL NAME
+    provider: openai_compatible
+    base_url: "your base url"
+    api_key_env: "DEEPSEEK_API_KEY"
+    model: "YOUR MODEL NAME"
+    temperature: 0
+    timeout: 60
