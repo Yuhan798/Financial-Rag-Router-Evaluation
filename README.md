@@ -81,8 +81,6 @@ DEEPSEEK_API_KEY=your_deepseek_api_key
 OPENAI_API_KEY=your_openai_api_key
 ```
 
-注意：`.env` 包含敏感信息，不要上传到 GitHub。
-
 ### 4.2 配置模型
 
 在 `model_config.yaml` 中配置需要评测的模型。示例：
