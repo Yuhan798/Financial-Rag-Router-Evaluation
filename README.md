@@ -305,31 +305,7 @@ results/
 | `scoring.py` | 计算意图、实体、指标、路由、优先级、风险等评分 |
 | `runner.py` | 串联加载、调用、解析、评分和结果保存流程 |
 
-## 11. GitHub 提交建议
-
-建议提交：
-
-```text
-README.md
-router_eval.py
-requirements.txt
-model_config.yaml
-test_cases.json
-.env.example
-.gitignore
-src/router_eval/*.py
-```
-
-不要提交：
-
-```text
-.env
-results/
-__pycache__/
-*.pyc
-```
-
-## 12. 后续可扩展方向
+## 11. 后续可扩展方向
 
 - 增加更多金融场景测试样例
 - 支持只评测指定模型或指定 case type
